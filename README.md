@@ -11,8 +11,6 @@ Admin loader, PUBG, INSERT. Windows 10/11, Steam.
 
 ## Aim tuning
 
-## Aim tuning
-
 | Parameter | Default | Range | Meaning |
 | --- | --- | --- | --- |
 | fov | 7 | 1-28 | reaction radius |
@@ -21,8 +19,6 @@ Admin loader, PUBG, INSERT. Windows 10/11, Steam.
 | visible | on | on/off | ignore cover |
 
 Start at defaults, change one value at a time and play a match between changes.
-
-## FAQ
 
 ## FAQ
 
@@ -36,19 +32,13 @@ Start at defaults, change one value at a time and play a match between changes.
 
 ## Compatibility
 
-## Compatibility
-
 - Windows 10 21H2 and newer, Windows 11
 - borderless and windowed fullscreen
 - 16:9 and 21:9, DPI up to 150%
 
 ## Architecture
 
-## Architecture
-
 The loader stays outside the client, reads through a handle and paints its own overlay. Nothing is injected, so a game crash never takes the tool with it.
-
-## Troubleshooting
 
 ## Troubleshooting
 
@@ -61,8 +51,6 @@ The loader stays outside the client, reads through a handle and paints its own o
 **Values wrong after patch.** Offsets are version bound, wait for a new build.
 
 **OBS flicker.** Streamproof on plus game capture.
-
-## Notes
 
 ## Notes
 
